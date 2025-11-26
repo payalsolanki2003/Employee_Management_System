@@ -1,0 +1,76 @@
+.employee-wrapper {
+    max-width: 850px;
+    margin: 40px auto;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+}
+
+.employee-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.employee-header h2 {
+    font-size: 28px;
+    font-weight: bold;
+    text-align: left;
+}
+
+.admin-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logout-btn {
+    background: transparent;
+    border: none;
+    color: #2563eb;
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+.logout-btn:hover {
+    color: #1745b5;
+}
+
+.employee-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.employee-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.employee-table th {
+    background-color: #f3f4f6;
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+}
+
+.employee-table td {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.employee-table tr:hover {
+    background: #f9fafb;
+}
+
+.view-link {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.view-link:hover {
+    text-decoration: underline;
+}
